@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+Demo/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+
+# Downloaded models & voices (run `python setup_models.py` on a fresh clone)
+models/*
+!models/wakeword/
+models/wakeword/*
+Qwen2.5-1.5B-Instruct-int4-ov/
+.cache/
+*.onnx
+*.onnx.data
+*.onnx.json
+*.safetensors
+*.bin
+
+# Share the small custom wake word models (~3.1 MB total, under 10 MB limit)
+!models/wakeword/hey_micro.onnx
+!models/wakeword/melspectrogram.onnx
+!models/wakeword/embedding_model.onnx
+
+# Runtime artifacts
+output.wav
+temp_*
+Knowledge.txt
+benchmark_*.csv
+benchmark_*.png
+*.log
+.ipynb_checkpoints/
+
+# Docs / markdown (untracked local notes; already-tracked README/briefs stay tracked)
+*.md
+
+# IDE & OS
+.idea/
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+desktop.ini

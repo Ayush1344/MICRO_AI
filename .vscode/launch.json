@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Micro - Live Demo",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/LiveDemo.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONUTF8": "1"
+            },
+            "justMyCode": true
+        }
+    ]
+}
